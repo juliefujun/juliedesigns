@@ -141,3 +141,20 @@
       .about-email-link:hover .about-email-icon {
         background: var(--surface-hover);
       }
+
+/* Stack the portrait above the full-width biography on smaller screens. */
+@media (max-width: 900px) {
+  .about-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .about-image-wrap {
+    position: static;
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 4 / 3;
+  }
+  .about-image-wrap img {
+    object-position: center top;
+  }
+}
