@@ -155,6 +155,6 @@
     aspect-ratio: 4 / 3;
   }
   .about-image-wrap img {
-    object-position: center top;
+    object-position: center 20%;
   }
 }

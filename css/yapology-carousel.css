@@ -1,4 +1,18 @@
-/* Yapology's gallery and brand guide, scoped to this project page. */
+/* Yapology's hero, gallery, and brand guide. */
+.yapology-hero picture {
+  display: block;
+  height: 100%;
+}
+
+@media (max-width: 900px) and (orientation: portrait) {
+  .yapology-hero {
+    aspect-ratio: 3815 / 4464;
+  }
+  .yapology-hero img {
+    object-fit: contain;
+  }
+}
+
 .yapology-gallery .img-row {
   align-items: start;
 }
